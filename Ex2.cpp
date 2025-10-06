@@ -3,12 +3,16 @@ using namespace std;
 int main()
 {
 int n;
+bool bornSup;
+bool bornInf;
 do{
 cout<<"Enter a positive integer lower than 70:"<<endl;
 cin>>n;
-if(n<=0) 
+bornSup=n>=70; 
+bornInf=n<=0;
+if(bornInf) 
 { cout<<"Your number is less than or equal to 0!"<<endl; } 
-if(n>=70)
+if(bornSup)
 { cout<<"Your number is greater than or equal to 70"<<endl; }
 }while(n<=0|| n>=70);
 for(int i=10; i>=0; i--)
