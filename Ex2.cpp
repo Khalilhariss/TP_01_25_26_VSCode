@@ -2,6 +2,12 @@
 using namespace std;
 int main()
 {
-cout<<"Ex2"<<endl;
+int n;
+cout<<"Enter a positive integer:"<<endl;
+cin>>n;
+for(int i=10; i>=0; i--)
+{
+cout<<n<<"x"<<i<<"="<<n*i<<endl;
+}
 return 0;
 }
